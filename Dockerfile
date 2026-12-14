@@ -9,9 +9,6 @@ COPY . /src
 
 WORKDIR /src
 
-#install dependency
-RUN npm install
-
 #open port 3000
 expose 3000
 

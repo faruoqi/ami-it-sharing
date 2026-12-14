@@ -10,7 +10,7 @@ COPY . /src
 WORKDIR /src
 
 #open port 3000
-expose 3000
+EXPOSE 3000
 
 ENTRYPOINT ["node","./server.mjs"]
 
